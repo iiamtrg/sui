@@ -400,9 +400,9 @@ pub enum SuiMoveValue {
     Vector(Vec<SuiMoveValue>),
     String(String),
     UID { id: ObjectID },
+    Variant(SuiMoveVariant),
     Struct(SuiMoveStruct),
     Option(Box<Option<SuiMoveValue>>),
-    Variant(SuiMoveVariant),
 }
 
 impl SuiMoveValue {
